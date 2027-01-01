@@ -10,7 +10,7 @@
   <a href="mailto:ariyan.azami84@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
-I work across the whole stack, from detection models and backend services down to circuit boards and flight controllers. My research is in real-time computer vision. I've also built backend systems for [Appli AI](https://applisolutions.com)'s hiring platform and trained medical imaging models at York's Laboratory of Advanced Biotechnologies.
+I work across the whole stack, from detection models and backend services down to circuit boards and flight controllers. My research is in real-time computer vision. I also build backend services for [Appli AI](https://applisolutions.com)'s hiring platform, including a community recommendation engine and the connections and followers social graph. Earlier in 2026 I studied and trained U-Net models for medical imaging at York's Laboratory of Advanced Biotechnologies.
 
 ### 🎯 ROD · Real-Time Obstacle Detection
 
@@ -26,7 +26,7 @@ A street-level dataset and benchmark for warning people with visual impairment a
 
 ### 🚀 Projects
 
-- 🛬 **[Phylax Tower](https://github.com/Ma1305/phylax-tower)**: AI agents that listen to airport tower radio and stop runway conflicts before they happen. Built with a team at a MongoDB hackathon in Toronto. `Python` `MongoDB Atlas` `Cloud Run`
+- 🛬 **[Phylax Tower](https://github.com/Ma1305/phylax-tower)**: AI agents that listen to airport tower radio and stop runway conflicts before they happen. Built by a team of four, **top 6 of 98 teams** at a MongoDB hackathon in Toronto. `Python` `MongoDB Atlas` `Cloud Run`
 - 🏋️ **[gym-coach](https://github.com/AriyanAzami/gym-coach)**: a training app that computes every set from what you last lifted. Works offline, with iPhone and Apple Watch apps. `Swift` `JavaScript` `Supabase`
 - 💡 **[Light Link](https://github.com/AriyanAzami/light-link)**: text sent through the air by an LED and read by a photoresistor, entirely in FPGA logic. Built with a partner. `Verilog` `DE10-Lite`
 - ⚖️ **[Prosecuto](https://github.com/sahandsamadirad/prosecuto)**: an AI assistant for disputing Ontario red-light-camera tickets, built by a team of four at NVIDIA Spark Hack Toronto. I ran the models locally on an ASUS GX10 (NVIDIA GB10) instead of through a hosted API. `LangGraph` `vLLM` `Next.js`
